@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Safety News &amp; Community Updates | SafeHer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">🛡️</span>
+        <span>
+          SafeHer
+          <span class="brand-sub">Your safety, our priority</span>
+        </span>
+      </a>
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="reports.html">Reports</a></li>
+        <li><a href="selfDefence.html">Self-Defense</a></li>
+        <li><a href="rights.html">Rights</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button type="button" id="discreet-btn" class="icon-btn hide-mobile" title="Quick Cover Screen (Esc)">🕶️ Cover</button>
+        <button type="button" id="theme-toggle" class="icon-btn" title="Toggle theme">🌙</button>
+        <button type="button" class="nav-sos-btn" data-open-sos>🚨 SOS</button>
+      </div>
+    </nav>
+  </header>
+
+  <section class="page-banner">
+    <div class="page-banner-inner">
+      <span class="eyebrow">📰 Community &amp; Awareness</span>
+      <h1>Safety News &amp; Community Updates</h1>
+      <p>Publish local safety advisories, read awareness stories, and stay informed on women's safety news.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="grid-2" style="align-items:start;">
+      <!-- Publish News Form -->
+      <section class="card">
+        <div class="card-header">
+          <div>
+            <h2 class="card-title">✍️ Post Safety Update or Article</h2>
+            <p class="card-subtitle">Share neighborhood advisories, transit alerts, or safety articles locally.</p>
+          </div>
+        </div>
+
+        <form id="newsForm" class="stack-md">
+          <div class="form-group">
+            <label class="form-label" for="title">Headline / Title</label>
+            <input type="text" id="title" class="input" placeholder="e.g. Late-night metro shuttle update" required />
+          </div>
+
+          <div class="grid-2" style="gap:0.75rem;">
+            <div class="form-group">
+              <label class="form-label" for="category">Category</label>
+              <select id="category" class="select">
+                <option value="Safety Advisory">Safety Advisory</option>
+                <option value="Local Alert">Local Alert</option>
+                <option value="Awareness">Awareness</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="date">Date</label>
+              <input type="date" id="date" class="input" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="content">Article / Advisory Details</label>
+            <textarea id="content" class="textarea" placeholder="Write the safety update, location context, or awareness tip..." required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="sourceLink">Optional Reference Link</label>
+            <input type="url" id="sourceLink" class="input" placeholder="https://..." />
+          </div>
+
+          <button type="submit" class="btn btn-primary">Publish Update</button>
+        </form>
+      </section>
+
+      <!-- Community Updates & Curated News -->
+      <div class="stack-lg">
+        <section class="card">
+          <div class="section-heading" style="margin-bottom:1rem;">
+            <div>
+              <h2>📢 Community Posted Updates</h2>
+              <p>Saved in your browser.</p>
+            </div>
+            <input type="search" id="newsSearch" class="input" style="width:200px;" placeholder="Search updates..." aria-label="Search uploaded news" />
+          </div>
+          <div id="newsDisplay" class="stack-md"></div>
+        </section>
+
+        <section class="card">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">📺 Featured Safety Reports &amp; Headlines</h2>
+              <p class="card-subtitle">Important public safety coverage and awareness reports.</p>
+            </div>
+          </div>
+          <ul id="news-list" class="contact-list"></ul>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>SafeHer — Women's Safety App</strong> &middot; &copy; 2026 Developed &amp; Maintained by Priyanka Wagh</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="reports.html">Reports</a>
+        <a href="rights.html">Legal Rights</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script src="news.js"></script>
+</body>
+</html>

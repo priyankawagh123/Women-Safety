@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Know Your Rights | SafeHer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">🛡️</span>
+        <span>
+          SafeHer
+          <span class="brand-sub">Your safety, our priority</span>
+        </span>
+      </a>
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="reports.html">Reports</a></li>
+        <li><a href="selfDefence.html">Self-Defense</a></li>
+        <li><a href="rights.html">Rights</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button type="button" id="discreet-btn" class="icon-btn hide-mobile" title="Quick Cover Screen (Esc)">🕶️ Cover</button>
+        <button type="button" id="theme-toggle" class="icon-btn" title="Toggle theme">🌙</button>
+        <button type="button" class="nav-sos-btn" data-open-sos>🚨 SOS</button>
+      </div>
+    </nav>
+  </header>
+
+  <section class="page-banner">
+    <div class="page-banner-inner">
+      <span class="eyebrow">⚖️ Legal Awareness</span>
+      <h1>Know Your Legal Rights</h1>
+      <p>Essential laws, emergency filing rights, and legal protections to help tackle harassment, abuse, and cybercrime.</p>
+    </div>
+  </section>
+
+  <main class="container container-narrow stack-lg">
+    <section class="card">
+      <div class="section-heading" style="margin-bottom:1rem;">
+        <div class="tabs-bar" style="margin-bottom:0;" role="tablist" aria-label="Legal categories">
+          <button type="button" class="tab-btn active" data-category="female" role="tab" aria-selected="true">Female Laws</button>
+          <button type="button" class="tab-btn" data-category="male" role="tab" aria-selected="false">Male Safeguards</button>
+          <button type="button" class="tab-btn" data-category="general" role="tab" aria-selected="false">Emergency &amp; Cyber Rights</button>
+          <button type="button" class="tab-btn" data-category="all" role="tab" aria-selected="false">View All</button>
+        </div>
+        <div style="display:flex;gap:0.65rem;align-items:center;flex-wrap:wrap;">
+          <input type="search" id="rightsSearch" class="input" style="width:230px;" placeholder="Search laws or keywords..." aria-label="Search laws" />
+          <div id="google_translate_element"></div>
+        </div>
+      </div>
+
+      <div id="rightsList" class="stack-md"></div>
+    </section>
+
+    <section class="card" style="background:var(--bg-rose-tint);border-color:rgba(216,27,96,0.2);">
+      <h2 class="card-title">📞 Quick Legal &amp; Helpline Directory</h2>
+      <p class="card-subtitle" style="margin-bottom:0.85rem;">Official support numbers when filing a complaint or seeking urgent protection.</p>
+      <div class="btn-group">
+        <a href="tel:1091" class="btn btn-primary btn-sm">Women Helpline: 1091</a>
+        <a href="tel:181" class="btn btn-primary btn-sm">Domestic Abuse: 181</a>
+        <a href="tel:1930" class="btn btn-secondary btn-sm">Cyber Crime: 1930</a>
+        <a href="tel:15100" class="btn btn-secondary btn-sm">NALSA Free Legal Aid: 15100</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>SafeHer — Women's Safety App</strong> &middot; &copy; 2026 Developed &amp; Maintained by Priyanka Wagh</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="reports.html">Reports</a>
+        <a href="selfDefence.html">Self-Defense</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function googleTranslateElementInit() {
+      if (window.google && window.google.translate) {
+        new google.translate.TranslateElement({ pageLanguage: 'en' }, 'google_translate_element');
+      }
+    }
+  </script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
+  <script src="app.js"></script>
+  <script src="rights.js"></script>
+</body>
+</html>

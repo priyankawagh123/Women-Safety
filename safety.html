@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Safety Clips &amp; Community Videos | SafeHer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">🛡️</span>
+        <span>
+          SafeHer
+          <span class="brand-sub">Your safety, our priority</span>
+        </span>
+      </a>
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="reports.html">Reports</a></li>
+        <li><a href="selfDefence.html">Self-Defense</a></li>
+        <li><a href="rights.html">Rights</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button type="button" id="discreet-btn" class="icon-btn hide-mobile" title="Quick Cover Screen (Esc)">🕶️ Cover</button>
+        <button type="button" id="theme-toggle" class="icon-btn" title="Toggle theme">🌙</button>
+        <button type="button" class="nav-sos-btn" data-open-sos>🚨 SOS</button>
+      </div>
+    </nav>
+  </header>
+
+  <section class="page-banner">
+    <div class="page-banner-inner">
+      <span class="eyebrow">🎬 Community Clips</span>
+      <h1>Women's Safety Video Sharing</h1>
+      <p>Save and watch short safety clips, YouTube Shorts, or Vimeo awareness videos.</p>
+    </div>
+  </section>
+
+  <main class="container container-narrow stack-lg">
+    <section class="card">
+      <form id="safetyVideoForm" class="btn-group" style="align-items:center;">
+        <input type="url" id="videoLinkInput" class="input" style="flex:1;min-width:240px;" placeholder="Paste YouTube, YouTube Shorts, or Vimeo link..." required />
+        <button type="submit" class="btn btn-primary">Add Video</button>
+      </form>
+    </section>
+
+    <section>
+      <div class="section-heading">
+        <h2>Shared Safety Videos</h2>
+      </div>
+      <div id="videoList" class="video-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>SafeHer — Women's Safety App</strong> &middot; &copy; 2026 Developed &amp; Maintained by Priyanka Wagh</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="selfDefence.html">Self-Defense</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script src="safety.js"></script>
+</body>
+</html>

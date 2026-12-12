@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Self-Defense Tutorials &amp; Videos | SafeHer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">🛡️</span>
+        <span>
+          SafeHer
+          <span class="brand-sub">Your safety, our priority</span>
+        </span>
+      </a>
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="reports.html">Reports</a></li>
+        <li><a href="selfDefence.html">Self-Defense</a></li>
+        <li><a href="rights.html">Rights</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button type="button" id="discreet-btn" class="icon-btn hide-mobile" title="Quick Cover Screen (Esc)">🕶️ Cover</button>
+        <button type="button" id="theme-toggle" class="icon-btn" title="Toggle theme">🌙</button>
+        <button type="button" class="nav-sos-btn" data-open-sos>🚨 SOS</button>
+      </div>
+    </nav>
+  </header>
+
+  <section class="page-banner">
+    <div class="page-banner-inner">
+      <span class="eyebrow">🥋 Practical Preparedness</span>
+      <h1>Self-Defense Guides &amp; Safety Videos</h1>
+      <p>Learn essential escape techniques, assertive boundary tactics, and curate your own library of YouTube or Vimeo training videos.</p>
+    </div>
+  </section>
+
+  <main class="container stack-lg">
+    <!-- Core Self-Defense Techniques -->
+    <section>
+      <div class="section-heading">
+        <div>
+          <h2>Core Escape &amp; De-Escalation Techniques</h2>
+          <p>Quick-reference defensive principles designed to create space and escape safely.</p>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <span class="badge badge-primary" style="margin-bottom:0.6rem;">Technique 01</span>
+          <h3 style="margin-bottom:0.4rem;">Wrist Grab Release</h3>
+          <p class="card-subtitle">Rotate your forearm toward the attacker's thumb (the weakest point of any grip) and pull sharply back toward your own body while stepping away.</p>
+        </article>
+        <article class="card">
+          <span class="badge badge-primary" style="margin-bottom:0.6rem;">Technique 02</span>
+          <h3 style="margin-bottom:0.4rem;">Voice &amp; Stance Projection</h3>
+          <p class="card-subtitle">Keep feet shoulder-width apart with hands raised at chest level. Use a loud, clear command ("STOP! BACK OFF!") to attract bystanders and deter escalation.</p>
+        </article>
+        <article class="card">
+          <span class="badge badge-primary" style="margin-bottom:0.6rem;">Technique 03</span>
+          <h3 style="margin-bottom:0.4rem;">Vulnerable Target Zones</h3>
+          <p class="card-subtitle">If physically restrained, target high-sensitivity zones—eyes, nose bridge, throat, groin, or instep—solely to break free and run to a populated area.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Add Video Form -->
+    <section class="card">
+      <div class="card-header">
+        <div>
+          <h2 class="card-title">🎥 Add Self-Defense or Awareness Video</h2>
+          <p class="card-subtitle">Supports YouTube links, YouTube Shorts, youtu.be, and Vimeo URLs.</p>
+        </div>
+      </div>
+
+      <form id="videoForm" class="grid-3" style="align-items:end;">
+        <div class="form-group">
+          <label class="form-label" for="videoTitle">Video Title</label>
+          <input type="text" id="videoTitle" class="input" placeholder="e.g. 5 Basic Self-Defense Moves" />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="videoInput">YouTube / Vimeo URL</label>
+          <input type="url" id="videoInput" class="input" placeholder="https://www.youtube.com/watch?v=..." required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="videoCategory">Category</label>
+          <div style="display:flex;gap:0.5rem;">
+            <select id="videoCategory" class="select">
+              <option value="Self-Defense">Self-Defense</option>
+              <option value="Awareness">Awareness</option>
+              <option value="First Aid">First Aid</option>
+            </select>
+            <button type="submit" class="btn btn-primary" style="white-space:nowrap;">+ Add Video</button>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <!-- Video Library -->
+    <section>
+      <div class="section-heading">
+        <div>
+          <h2>Saved Tutorial Library</h2>
+          <p>Play embedded tutorials directly or open them externally.</p>
+        </div>
+      </div>
+      <div class="video-grid" id="videoContainer"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div><strong>SafeHer — Women's Safety App</strong> &middot; &copy; 2026 Developed &amp; Maintained by Priyanka Wagh</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="reports.html">Reports</a>
+        <a href="rights.html">Legal Rights</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script src="selfDefence.js"></script>
+</body>
+</html>
